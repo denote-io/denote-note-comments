@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "denote.note-comments",
   "name": "Note comments",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Keep local note and range comments in vault-owned sidecars without changing Markdown.",
   "publisher": {
     "name": "Denote",

@@ -55,9 +55,9 @@ URL, size, and SHA-256 digest.
 [v0.1.1](https://github.com/denote-io/denote-note-comments/releases/tag/v0.1.1) republishes the identical archive Denote
 already offers (`166bf798be211a907ac10ed8fed50b528215b4cf9d0334f76b27fbab0253d351`, 18485 bytes),
 built from source commit `75937a627d157f7698703485a5cb686cab9bb576` in
-denote-io/denote. The source in this repository is unchanged from that commit.
+denote-io/denote. The source of that version is unchanged from that commit.
 
-CI rebuilds that version and checks it matches the published archive byte for
+CI rebuilds the current version and checks it matches the published archive byte for
 byte, so a source change cannot ship without a version bump.
 
 ## License
